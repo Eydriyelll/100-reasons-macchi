@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reasons I Love You - Monthsary</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="confetti-container"></div>
+    <div class="scaffold">
+        <header class="app-bar">
+            <div class="header-content">
+                <div class="header-title">
+                    <span class="icon">🎉</span>
+                    <h1>Happy 10th Monthsary!</h1>
+                </div>
+                <p class="header-subtitle">Tap a reason to read more!</p>
+            </div>
+        </header>
+
+        <main class="content-body">
+            <div class="top-stats-row">
+                <div class="stat-card liked-reasons">
+                    <div class="stat-icon-text">
+                        <span class="stat-icon heart-icon">♥</span>
+                        <div class="stat-text">
+                            <h2 class="stat-title">Liked Reasons</h2>
+                            <p class="stat-value"><span id="liked-count">0</span> / <span id="like-threshold">50</span> to unlock</p>
+                        </div>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" id="progress-bar" style="width: 0%;"></div>
+                    </div>
+                </div>
+
+                <div class="stat-card surprise-button" id="surprise-button">
+                    <span class="surprise-icon" id="surprise-icon">🔒</span>
+                    <p class="surprise-text" id="surprise-text">Surprise (Locked)</p>
+                </div>
+            </div>
+
+            <div class="reasons-grid" id="reasons-grid">
+                </div>
+
+            <div class="letter-card-wrapper">
+                <div class="letter-card" id="letter-card">
+                    <div class="letter-content">
+                        <h2>A Special Message for You</h2>
+                        <p>Open this on our 10th Monthsary to read the full letter from Adriel.</p>
+                    </div>
+                    <span class="mail-icon">✉️</span>
+                </div>
+            </div>
+
+            <div id="single-card-view" class="single-card-container">
+                <button id="back-to-grid" class="back-button">
+                    ← Back to all reasons
+                </button>
+                <div id="single-card-content" class="single-card-content">
+                    </div>
+            </div>
+
+        </main>
+    </div>
+
+    <div id="popup-overlay" class="modal-overlay">
+        <div id="letter-popup" class="modal-content letter-modal">
+            <div class="modal-header">
+                <h3>A Letter for Micah ✨</h3>
+                <button class="close-btn" data-close-target="letter-popup">✕</button>
+            </div>
+            <div class="modal-body">
+                <p id="letter-content-text"></p>
+            </div>
+        </div>
+
+        <div id="gallery-page" class="modal-content gallery-modal">
+            <div class="modal-header">
+                <h3>Surprise Gallery! (10 Months)</h3>
+                <button class="close-btn" data-close-target="gallery-page">✕</button>
+            </div>
+            <div class="gallery-grid" id="gallery-grid">
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
